@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    container_name: beautystudio-db
+    environment:
+      POSTGRES_DB: beautystudio
+      POSTGRES_USER: beautystudio
+      POSTGRES_PASSWORD: beautystudio
+    ports:
+      - "5432:5432"
+    volumes:
+      - beautystudio-data:/var/lib/postgresql/data
+volumes:
+  beautystudio-data:
